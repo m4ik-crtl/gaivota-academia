@@ -1,0 +1,6 @@
+# Prévia conceitual independente — reduz/bloqueia indexação em buscadores.
+# Ao publicar como site oficial da Gaivota Academia, substitua por:
+# User-agent: *
+# Allow: /
+User-agent: *
+Disallow: /
