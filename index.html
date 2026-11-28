@@ -17,7 +17,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=5">
 </head>
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
@@ -223,37 +223,39 @@
               </figcaption>
             </figure>
 
-            <figure class="hero__card-photo hero__card-photo--sub">
-              <div class="hero__photo-frame">
-                <img
-                  src="assets/images/piscina-natacao.webp"
-                  alt="Alunos nadando na piscina aquecida da Gaivota Academia"
-                  width="1400"
-                  height="405"
-                  decoding="async"
-                >
-              </div>
-              <figcaption>
-                2 piscinas aquecidas
-                <span>+250 m²</span>
-              </figcaption>
-            </figure>
+            <div class="hero__sub-row">
+              <figure class="hero__card-photo">
+                <div class="hero__photo-frame">
+                  <img
+                    src="assets/images/piscina-natacao.webp"
+                    alt="Alunos nadando na piscina aquecida da Gaivota Academia"
+                    width="1400"
+                    height="405"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption>
+                  2 piscinas aquecidas
+                  <span>+250 m²</span>
+                </figcaption>
+              </figure>
 
-            <figure class="hero__card-photo hero__card-photo--sub">
-              <div class="hero__photo-frame">
-                <img
-                  src="assets/images/ginastica-grupo.webp"
-                  alt="Aula coletiva de ginástica na sala ampla da Gaivota Academia"
-                  width="1400"
-                  height="433"
-                  decoding="async"
-                >
-              </div>
-              <figcaption>
-                Sala de ginástica
-                <span>120 m²</span>
-              </figcaption>
-            </figure>
+              <figure class="hero__card-photo">
+                <div class="hero__photo-frame">
+                  <img
+                    src="assets/images/ginastica-grupo.webp"
+                    alt="Aula coletiva de ginástica na sala ampla da Gaivota Academia"
+                    width="1400"
+                    height="433"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption>
+                  Sala de ginástica
+                  <span>120 m²</span>
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
 
@@ -268,7 +270,7 @@
             <span class="stat-card__label">de estrutura aquática e terrestre</span>
           </div>
           <div class="stat-card">
-            <span class="stat-card__value">+300.000 L</span>
+            <span class="stat-card__value">+300 mil L</span>
             <span class="stat-card__label">em 2 piscinas tratadas e aquecidas (+250 m²)</span>
           </div>
           <div class="stat-card stat-card--orange">
@@ -561,7 +563,7 @@
             <button class="gallery-filter-btn" type="button" aria-pressed="false" data-gallery-filter="musculacao">Musculação</button>
             <button class="gallery-filter-btn" type="button" aria-pressed="false" data-gallery-filter="aulas">Aulas &amp; Espaço</button>
           </div>
-          <p class="gallery-hint">8 fotos reais verificadas · clique para ampliar</p>
+          <p class="gallery-hint">8 fotos reais · deslize ou clique para ampliar</p>
         </div>
 
         <div class="photo-gallery" id="photo-gallery" data-reveal>
@@ -1272,6 +1274,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=5" defer></script>
 </body>
 </html>
