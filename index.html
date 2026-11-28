@@ -8,13 +8,13 @@
   <title>Gaivota Academia — Prévia Conceitual de Redesenho (Jardim Bonfiglioli, SP)</title>
   <meta
     name="description"
-    content="Demonstração independente de redesenho para a Gaivota Academia no Jardim Bonfiglioli (São Paulo - SP): natação, hidroginástica, musculação, ginástica, planos comparáveis, horários e contato direto."
+    content="Demonstração independente de redesenho para a Gaivota Academia no Jardim Bonfiglioli (São Paulo - SP): natação, hidroginástica, musculação, ginástica, galeria de fotos reais, planos comparáveis, horários e contato direto."
   >
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
     rel="stylesheet"
   >
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -22,7 +22,7 @@
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
-  <!-- Faixa de identificação de demonstração independente -->
+  <!-- Faixa de demonstração independente -->
   <div class="demo-bar" role="note" aria-label="Aviso de demonstração independente">
     <div class="container demo-bar__inner">
       <p class="demo-bar__notice">
@@ -42,11 +42,11 @@
     </div>
   </div>
 
-  <!-- Cabeçalho Principal -->
+  <!-- Cabeçalho Principal em Vidro -->
   <header class="site-header" id="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="#inicio" aria-label="Gaivota Academia — Início">
-        <span class="brand__logo-wrap">
+        <span class="brand__logo-box">
           <img
             class="brand__logo"
             src="assets/images/gaivota-logo.png"
@@ -64,10 +64,10 @@
       <nav class="primary-nav" aria-label="Navegação principal">
         <ul class="primary-nav__list">
           <li><a class="primary-nav__link" href="#modalidades">Modalidades</a></li>
+          <li><a class="primary-nav__link" href="#galeria">Galeria</a></li>
           <li><a class="primary-nav__link" href="#planos">Planos</a></li>
           <li><a class="primary-nav__link" href="#horarios">Horários</a></li>
-          <li><a class="primary-nav__link" href="#apresentacao">Estrutura</a></li>
-          <li><a class="primary-nav__link" href="#servicos">Serviços</a></li>
+          <li><a class="primary-nav__link" href="#estrutura">Estrutura</a></li>
           <li><a class="primary-nav__link" href="#contato">Contato</a></li>
         </ul>
       </nav>
@@ -105,13 +105,13 @@
     </div>
   </header>
 
-  <!-- Gaveta de Navegação Mobile -->
+  <!-- Gaveta Mobile -->
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu de navegação">
     <div class="mobile-drawer__backdrop" id="drawer-backdrop"></div>
     <div class="mobile-drawer__panel">
       <div class="mobile-drawer__head">
         <a class="brand" href="#inicio">
-          <span class="brand__logo-wrap">
+          <span class="brand__logo-box">
             <img
               class="brand__logo"
               src="assets/images/gaivota-logo.png"
@@ -133,10 +133,10 @@
       <nav aria-label="Menu mobile">
         <ul class="mobile-drawer__nav">
           <li><a class="mobile-drawer__link" href="#modalidades">Modalidades <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="mobile-drawer__link" href="#galeria">Galeria de Fotos <span aria-hidden="true">&rarr;</span></a></li>
           <li><a class="mobile-drawer__link" href="#planos">Planos <span aria-hidden="true">&rarr;</span></a></li>
           <li><a class="mobile-drawer__link" href="#horarios">Horários <span aria-hidden="true">&rarr;</span></a></li>
-          <li><a class="mobile-drawer__link" href="#apresentacao">Estrutura e História <span aria-hidden="true">&rarr;</span></a></li>
-          <li><a class="mobile-drawer__link" href="#servicos">Serviços <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="mobile-drawer__link" href="#estrutura">Estrutura e Serviços <span aria-hidden="true">&rarr;</span></a></li>
           <li><a class="mobile-drawer__link" href="#contato">Contato <span aria-hidden="true">&rarr;</span></a></li>
         </ul>
       </nav>
@@ -151,8 +151,8 @@
           Falar pelo WhatsApp
         </a>
         <div class="mobile-drawer__phones">
-          <a class="btn btn--outline-light btn--sm" href="tel:+551137268565">(11) 3726-8565</a>
-          <a class="btn btn--outline-light btn--sm" href="tel:+551137267100">(11) 3726-7100</a>
+          <a class="btn btn--glass btn--sm" href="tel:+551137268565">(11) 3726-8565</a>
+          <a class="btn btn--glass btn--sm" href="tel:+551137267100">(11) 3726-7100</a>
         </div>
       </div>
     </div>
@@ -160,295 +160,257 @@
 
   <main id="conteudo-principal">
     <!-- ====================================================================
-         1. HERO ATLÉTICO — ENERGIA DE CLUBE, ZERO BANNERS SOBREPOSTOS
+         1. HERO CINEMATOGRÁFICO COM CENAS REAIS & BARRA GLASSMÓRFICA
          ==================================================================== -->
     <section class="hero" id="inicio" aria-labelledby="hero-heading">
-      <div class="container">
-        <div class="hero__grid">
-          <div class="hero__content">
-            <p class="hero__eyebrow">Jardim Bonfiglioli · Zona Oeste de São Paulo</p>
-            <h1 class="hero__title" id="hero-heading">
-              Água, força e <span class="hero__title-accent">movimento</span> para toda a família
-            </h1>
-            <p class="hero__lead">
-              Há mais de 34 anos com fácil acesso pela Rodovia Raposo Tavares, a Gaivota Academia une duas piscinas tratadas e aquecidas diariamente, musculação com acompanhamento desde o primeiro treino, Studio de Spinning e mais de 500 aulas mensais em um espaço completo de 1.300 m².
-            </p>
+      <div class="hero__backdrop" aria-hidden="true">
+        <div class="hero__slide is-active" data-hero-slide="0">
+          <img
+            src="assets/images/hero-treino.webp"
+            alt=""
+            width="1440"
+            height="493"
+            fetchpriority="high"
+          >
+        </div>
+        <div class="hero__slide" data-hero-slide="1">
+          <img
+            src="assets/images/piscina-natacao.webp"
+            alt=""
+            width="1400"
+            height="405"
+            decoding="async"
+          >
+        </div>
+        <div class="hero__slide" data-hero-slide="2">
+          <img
+            src="assets/images/ginastica-grupo.webp"
+            alt=""
+            width="1400"
+            height="433"
+            decoding="async"
+          >
+        </div>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
 
-            <div class="hero__actions">
-              <a
-                class="btn btn--whatsapp"
-                id="hero-whatsapp-cta"
-                href="https://wa.me/5511959569046?text=Ol%C3%A1!%20Vim%20conhecer%20a%20Gaivota%20Academia%20e%20gostaria%20de%20consultar%20as%20condi%C3%A7%C3%B5es%20dos%20planos."
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.93-5.34 11.93-11.92 0-3.19-1.24-6.18-3.48-8.42zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
-                </svg>
-                Consultar condições no WhatsApp
-              </a>
-              <a class="btn btn--outline-light" href="#planos">Comparar planos</a>
-            </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Jardim Bonfiglioli · Zona Oeste de São Paulo</p>
+          <h1 class="hero__title" id="hero-heading">
+            Natação, musculação e ginástica com estrutura de clube
+          </h1>
+          <p class="hero__lead">
+            Há mais de 34 anos com fácil acesso pela Rodovia Raposo Tavares, a Gaivota Academia reúne mais de 1.300 m² com duas piscinas tratadas e aquecidas diariamente, acompanhamento real na musculação, Studio de Spinning e mais de 500 aulas mensais.
+          </p>
 
-            <ul class="hero__meta-row">
-              <li>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                  <circle cx="12" cy="10" r="3"/>
-                </svg>
-                Fácil acesso pela Rodovia Raposo Tavares
-              </li>
-              <li>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                </svg>
-                Natação infantil a partir dos 2 anos
-              </li>
-            </ul>
+          <div class="hero__actions">
+            <a
+              class="btn btn--whatsapp"
+              id="hero-whatsapp-cta"
+              href="https://wa.me/5511959569046?text=Ol%C3%A1!%20Vim%20conhecer%20a%20Gaivota%20Academia%20e%20gostaria%20de%20consultar%20as%20condi%C3%A7%C3%B5es%20dos%20planos."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.93-5.34 11.93-11.92 0-3.19-1.24-6.18-3.48-8.42zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+              </svg>
+              Consultar condições no WhatsApp
+            </a>
+            <a class="btn btn--glass" href="#planos">Comparar planos</a>
           </div>
 
-          <div class="hero__mosaic" aria-label="Fotos reais da Gaivota Academia">
-            <div class="hero__frame hero__frame--main">
-              <img
-                src="assets/images/hero-treino.webp"
-                alt="Treinadora da Gaivota Academia orientando aluna durante exercício na musculação"
-                width="1440"
-                height="493"
-                fetchpriority="high"
-              >
-              <span class="hero__frame-label">Musculação acompanhada desde o 1º treino</span>
-            </div>
-            <div class="hero__frame hero__frame--sub">
-              <img
-                src="assets/images/piscina-natacao.webp"
-                alt="Alunos nadando na piscina aquecida da Gaivota Academia"
-                width="1400"
-                height="405"
-                decoding="async"
-              >
-              <span class="hero__frame-label">2 piscinas aquecidas</span>
-            </div>
-            <div class="hero__frame hero__frame--sub">
-              <img
-                src="assets/images/modalidade-ginastica.webp"
-                alt="Turma animada em aula de Zumba e ginástica na Gaivota Academia"
-                width="345"
-                height="220"
-                decoding="async"
-              >
-              <span class="hero__frame-label">Ginástica e Zumba</span>
-            </div>
-          </div>
+          <ul class="hero__meta">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              Fácil acesso pela Rodovia Raposo Tavares
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              Natação infantil a partir dos 2 anos
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__scene-switcher" role="group" aria-label="Alternar foto de fundo da academia">
+          <button class="scene-btn" type="button" aria-pressed="true" data-hero-scene="0">Musculação</button>
+          <button class="scene-btn" type="button" aria-pressed="false" data-hero-scene="1">Piscinas</button>
+          <button class="scene-btn" type="button" aria-pressed="false" data-hero-scene="2">Ginástica</button>
         </div>
       </div>
 
-      <!-- Placar Arquitetônico de Dados Verificados -->
-      <div class="scoreboard" aria-label="Números verificados da Gaivota Academia">
-        <div class="container">
-          <div class="scoreboard__grid">
-            <div class="scoreboard__item">
-              <span class="scoreboard__num">+34 ANOS</span>
-              <span class="scoreboard__desc">de história no Jardim Bonfiglioli</span>
-            </div>
-            <div class="scoreboard__item">
-              <span class="scoreboard__num">+1.300 M²</span>
-              <span class="scoreboard__desc">de estrutura aquática e terrestre</span>
-            </div>
-            <div class="scoreboard__item">
-              <span class="scoreboard__num">+300.000 L</span>
-              <span class="scoreboard__desc">em 2 piscinas aquecidas (+250 m²)</span>
-            </div>
-            <div class="scoreboard__item">
-              <span class="scoreboard__num">+500 AULAS</span>
-              <span class="scoreboard__desc">mensais de ginástica (+100 de Spinning)</span>
-            </div>
+      <div class="container hero-stats" aria-label="Destaques verificados da estrutura">
+        <div class="hero-stats__bar">
+          <div class="hero-stat">
+            <span class="hero-stat__num">+34 anos</span>
+            <span class="hero-stat__label">de tradição no Jardim Bonfiglioli</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat__num">+1.300 m²</span>
+            <span class="hero-stat__label">de estrutura aquática e terrestre</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat__num">+300.000 L</span>
+            <span class="hero-stat__label">em 2 piscinas aquecidas (+250 m²)</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat__num">+500 aulas</span>
+            <span class="hero-stat__label">mensais de ginástica (+100 de bike)</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         2. MODALIDADES — VITRINE ASSIMÉTRICA DE CLUBE ESPORTIVO
+         2. MODALIDADES — MOLDURAS REFINADAS E ZOOM SUAVE
          ==================================================================== -->
     <section class="section" id="modalidades" aria-labelledby="modalidades-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <p class="section-kicker">Modalidades</p>
           <h2 class="section-title" id="modalidades-heading">
-            Do primeiro mergulho ao treino de alta energia
+            Atividades aquáticas e terrestres em um só lugar
           </h2>
           <p class="section-lead">
-            Estrutura completa para combinar piscina aquecida, sala de musculação acompanhada e aulas coletivas na mesma academia.
+            Treine com acompanhamento profissional em ambientes amplos e acolhedores — da primeira aula na piscina à rotina completa de musculação e ginástica.
           </p>
         </div>
 
-        <!-- Destaque Aquático Completo (Natação + Hidroginástica) -->
-        <article class="aquatic-banner" aria-labelledby="aquatico-title">
-          <div class="aquatic-banner__content">
-            <span class="aquatic-banner__tag">Complexo Aquático · 2 Piscinas (+250 m²)</span>
-            <h3 class="aquatic-banner__title" id="aquatico-title">
-              Natação Infantil, Adulta e Hidroginástica
-            </h3>
-            <p class="aquatic-banner__desc">
-              Mais de 300.000 litros de água tratada e aquecida diariamente, com turmas organizadas por níveis de aprendizagem e professores especializados para perder o medo, aprender ou aperfeiçoar técnicas com segurança.
-            </p>
-
-            <div class="aquatic-pillars">
-              <div class="aquatic-pillar">
-                <strong>Natação Infantil (a partir de 2 anos)</strong>
-                <span>Desenvolvimento de coordenação, habilidades motoras e força em ambiente acolhedor e seguro.</span>
-              </div>
-              <div class="aquatic-pillar">
-                <strong>Natação Adulta (iniciantes e avançados)</strong>
-                <span>Teste de nivelamento para direcionar aprendizado, condicionamento físico e estilo de nado.</span>
-              </div>
-              <div class="aquatic-pillar">
-                <strong>Hidroginástica · Piscina 1 (45 min.)</strong>
-                <span>Aulas de segunda a sábado em horários da manhã, tarde e noite — incluída no plano Clube+.</span>
-              </div>
-              <div class="aquatic-pillar">
-                <strong>Hidroterapia (Fisioterapia)</strong>
-                <span>Atendimento especializado na água conduzido pelo fisioterapeuta da academia.</span>
-              </div>
-            </div>
-
-            <div class="aquatic-banner__actions">
-              <a
-                class="btn btn--gold btn--sm"
-                href="https://wa.me/5511959569046?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20turmas%20e%20hor%C3%A1rios%20de%20Nata%C3%A7%C3%A3o%20ou%20Hidrogin%C3%A1stica."
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Consultar turmas aquáticas
-              </a>
-              <a class="btn btn--outline-light btn--sm" href="#horarios" data-jump-schedule="hidroginastica">
-                Ver grade de Hidroginástica
-              </a>
-            </div>
-          </div>
-
-          <div class="aquatic-banner__gallery">
-            <img
-              class="aquatic-banner__img-wide"
-              src="assets/images/piscina-natacao.webp"
-              alt="Nadadores treinando na piscina aquecida da Gaivota Academia"
-              width="1400"
-              height="405"
-              decoding="async"
-            >
-            <img
-              class="aquatic-banner__img-sq"
-              src="assets/images/modalidade-natacao.webp"
-              alt="Professora auxiliando criança durante aula de natação infantil"
-              width="345"
-              height="315"
-              decoding="async"
-            >
-            <img
-              class="aquatic-banner__img-sq"
-              src="assets/images/natacao-infantil.webp"
-              alt="Criança com touca e óculos de natação na beira da piscina da Gaivota"
-              width="1000"
-              height="448"
-              decoding="async"
-            >
-          </div>
-        </article>
-
-        <!-- Destaque Terrestre: Musculação + Ginástica/Spinning/Run -->
-        <div class="terrestrial-grid">
-          <!-- Musculação -->
-          <article class="sport-card">
-            <div class="sport-card__media">
+        <div class="modalities-grid">
+          <!-- Natação Infantil e Adulta -->
+          <article class="modality-card" data-reveal>
+            <div class="modality-card__frame">
               <img
-                src="assets/images/modalidade-musculacao.webp"
-                alt="Professora da Gaivota acompanhando execução de exercício na sala de musculação"
-                width="345"
-                height="401"
+                src="assets/images/natacao-infantil.webp"
+                alt="Criança com touca e óculos de natação na piscina aquecida da Gaivota Academia"
+                width="1000"
+                height="448"
                 decoding="async"
               >
-              <span class="sport-card__badge">Acompanhamento Real</span>
+              <span class="modality-card__pill">2 Piscinas Aquecidas · +250 m²</span>
             </div>
-            <div class="sport-card__body">
-              <h3 class="sport-card__title">Musculação Orientada</h3>
-              <p class="sport-card__desc">
-                Na Gaivota, você não treina sozinho. Nosso diferencial começa no primeiro dia, com entrevista junto ao treinador responsável para alinhar metas, segurança e conforto na sala de musculação.
+            <div class="modality-card__body">
+              <h3 class="modality-card__title">Natação Infantil e Adulta</h3>
+              <p class="modality-card__desc">
+                Mais de 300.000 litros de água tratada e aquecida diariamente, com turmas separadas por níveis de aprendizagem para respeitar o ritmo e objetivo de cada aluno.
               </p>
+              <ul class="modality-card__points">
+                <li><strong>Infantil (a partir de 2 anos):</strong> coordenação motora, força e confiança na água em ambiente seguro e acolhedor.</li>
+                <li><strong>Adulta (iniciantes e avançados):</strong> teste de nivelamento para aprendizado, condicionamento e aperfeiçoamento técnico.</li>
+              </ul>
+              <div class="modality-card__footer">
+                <a class="inline-link" href="#planos">Ver planos com natação &rarr;</a>
+                <a
+                  class="inline-link"
+                  href="https://wa.me/5511959569046?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20turmas%20e%20hor%C3%A1rios%20de%20Nata%C3%A7%C3%A3o."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Consultar turmas no WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
 
-              <ol class="journey-steps" aria-label="Etapas do atendimento na musculação">
-                <li>
-                  <span class="journey-steps__num">01</span>
-                  <strong>Entrevista inicial com seu treinador</strong>
-                </li>
-                <li>
-                  <span class="journey-steps__num">02</span>
-                  <strong>Avaliação física e definição de metas</strong>
-                </li>
-                <li>
-                  <span class="journey-steps__num">03</span>
-                  <strong>Montagem do treino personalizado</strong>
-                </li>
-                <li>
-                  <span class="journey-steps__num">04</span>
-                  <strong>Acompanhamento já no 1º treino</strong>
-                </li>
+          <!-- Hidroginástica -->
+          <article class="modality-card" data-reveal>
+            <div class="modality-card__frame">
+              <img
+                src="assets/images/piscina-natacao.webp"
+                alt="Alunos praticando atividade aquática na piscina aquecida da Gaivota Academia"
+                width="1400"
+                height="405"
+                decoding="async"
+              >
+              <span class="modality-card__pill">Piscina 1 · Aulas de 45 min.</span>
+            </div>
+            <div class="modality-card__body">
+              <h3 class="modality-card__title">Hidroginástica</h3>
+              <p class="modality-card__desc">
+                Exercícios na piscina aquecida com baixo impacto articular, conduzidos por professores dedicados em múltiplos horários ao longo da semana.
+              </p>
+              <ul class="modality-card__points">
+                <li>Aulas de segunda a sábado nos períodos da manhã, tarde e noite na Piscina 1.</li>
+                <li>Incluída no plano <strong>Clube+</strong> (todas as atividades de musculação e ginástica + 1 aula por dia de natação ou hidro).</li>
+              </ul>
+              <div class="modality-card__footer">
+                <a class="inline-link" href="#horarios" data-jump-schedule="hidroginastica">
+                  Abrir grade de Hidroginástica &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Musculação -->
+          <article class="modality-card" data-reveal>
+            <div class="modality-card__frame">
+              <img
+                src="assets/images/estrutura-salao.webp"
+                alt="Sala ampla de musculação equipada na unidade Jardim Bonfiglioli da Gaivota Academia"
+                width="1400"
+                height="433"
+                decoding="async"
+              >
+              <span class="modality-card__pill">Atendimento Personalizado</span>
+            </div>
+            <div class="modality-card__body">
+              <h3 class="modality-card__title">Musculação Orientada</h3>
+              <p class="modality-card__desc">
+                Foco em segurança, conforto e resultado desde o primeiro dia: seu programa é montado de forma personalizada com acompanhamento direto do treinador.
+              </p>
+              <ol class="journey-mini" aria-label="Etapas do atendimento na musculação">
+                <li><span>01 · INÍCIO</span>Entrevista com treinador</li>
+                <li><span>02 · DIAGNÓSTICO</span>Avaliação física</li>
+                <li><span>03 · PRESCRIÇÃO</span>Treino sob medida</li>
+                <li><span>04 · NA PRÁTICA</span>Acompanhamento no 1º treino</li>
               </ol>
-
-              <div class="sport-card__footer">
-                <a class="inline-link" href="#planos">Incluída nos planos Clube+ e Clube+ Solo &rarr;</a>
+              <div class="modality-card__footer">
+                <a class="inline-link" href="#planos">Disponível em Clube+ e Clube+ Solo &rarr;</a>
               </div>
             </div>
           </article>
 
           <!-- Ginástica, Spinning & Corrida -->
-          <article class="sport-card">
-            <div class="sport-card__media sport-card__media--dual">
+          <article class="modality-card" data-reveal>
+            <div class="modality-card__frame">
               <img
-                src="assets/images/modalidade-ginastica.webp"
-                alt="Aula coletiva animada de Zumba Fitness na Gaivota Academia"
-                width="345"
-                height="220"
+                src="assets/images/ginastica-grupo.webp"
+                alt="Aula coletiva de ginástica na sala ampla de 120 metros quadrados da Gaivota Academia"
+                width="1400"
+                height="433"
                 decoding="async"
               >
-              <img
-                src="assets/images/modalidade-boxe.webp"
-                alt="Professor conduzindo treino funcional e de boxe com aluna na sala de ginástica"
-                width="345"
-                height="347"
-                decoding="async"
-              >
-              <span class="sport-card__badge">+500 aulas/mês · Sala 120 m²</span>
+              <span class="modality-card__pill">+500 aulas/mês · Sala 120 m²</span>
             </div>
-            <div class="sport-card__body">
-              <h3 class="sport-card__title">Ginástica, Spinning e Corrida</h3>
-              <p class="sport-card__desc">
-                Uma das grandes especialidades da casa: aulas coletivas para cuidar do corpo se divertindo, incluindo Studio exclusivo de Spinning com mais de 100 aulas mensais de bike e 4 treinadores de Zumba Fitness.
+            <div class="modality-card__body">
+              <h3 class="modality-card__title">Ginástica, Spinning e Gaivota Run</h3>
+              <p class="modality-card__desc">
+                Studio exclusivo de Spinning (+100 aulas mensais de bike), 4 treinadores de Zumba Fitness e grupo de caminhada e corrida <strong>Gaivota Run</strong> (outdoor e na USP).
               </p>
-
-              <ul class="class-chips" aria-label="Modalidades de ginástica verificadas">
-                <li class="is-highlight">Studio Spinning (+100 aulas/mês)</li>
-                <li class="is-highlight">Zumba Fitness (4 treinadores)</li>
+              <ul class="class-chips" aria-label="Aulas coletivas verificadas">
+                <li class="is-featured">Studio Spinning</li>
+                <li class="is-featured">Zumba Fitness</li>
                 <li>Mat Pilates</li>
                 <li>Boxe</li>
                 <li>Hit</li>
                 <li>Circuito</li>
                 <li>Strong</li>
                 <li>GAP</li>
-                <li>Step (Inic. / Avanç.)</li>
+                <li>Step</li>
                 <li>Abdominal</li>
                 <li>Ritmos</li>
-                <li>Alongamento / Relax.</li>
+                <li>Alongamento</li>
                 <li>Localizada</li>
                 <li>Bottom Half</li>
               </ul>
-
-              <div class="run-callout">
-                <strong>Gaivota Run — "Gaivota não corre, voa":</strong> aulas de caminhada e corrida nos períodos matutino e noturno, com grupos outdoor e na USP.
-              </div>
-
-              <div class="sport-card__footer">
+              <div class="modality-card__footer">
                 <a class="inline-link" href="#horarios" data-jump-schedule="ginastica">
-                  Explorar grade de Ginástica &rarr;
+                  Abrir grade de Ginástica &rarr;
                 </a>
               </div>
             </div>
@@ -458,29 +420,233 @@
     </section>
 
     <!-- ====================================================================
-         3. PLANOS COMPARÁVEIS + SELETOR DE OBJETIVO INTERATIVO
+         3. GALERIA REAL INTERATIVA + LIGHTBOX (FOTOS COM MOLDURA E ZOOM)
          ==================================================================== -->
-    <section class="section section--mist" id="planos" aria-labelledby="planos-heading">
+    <section class="section section--subtle" id="galeria" aria-labelledby="galeria-heading">
       <div class="container">
-        <div class="section-header section-header--center">
-          <p class="section-kicker">Planos Comparáveis</p>
-          <h2 class="section-title" id="planos-heading">
-            Escolha a combinação ideal para a sua rotina
+        <div class="section-header" data-reveal>
+          <p class="section-kicker">Conheça por Dentro</p>
+          <h2 class="section-title" id="galeria-heading">
+            Ambientes e aulas reais da Gaivota Academia
           </h2>
           <p class="section-lead">
-            Compare o que cada plano oferece e consulte valores e condições vigentes diretamente pelo WhatsApp com a recepção.
+            Navegue pelos espaços da unidade no Jardim Bonfiglioli. Clique em qualquer foto para ampliar em tela cheia.
           </p>
         </div>
 
-        <!-- Seletor interativo puramente visual (sem coleta de dados) -->
-        <div class="goal-matcher" role="group" aria-label="Destacar plano por objetivo">
-          <span class="goal-matcher__label">Qual é o seu objetivo principal?</span>
+        <div class="gallery-toolbar" data-reveal>
+          <div class="gallery-filters" role="group" aria-label="Filtrar galeria de fotos">
+            <button class="gallery-filter-btn" type="button" aria-pressed="true" data-gallery-filter="todos">Todas as fotos</button>
+            <button class="gallery-filter-btn" type="button" aria-pressed="false" data-gallery-filter="aquatico">Aquático</button>
+            <button class="gallery-filter-btn" type="button" aria-pressed="false" data-gallery-filter="musculacao">Musculação</button>
+            <button class="gallery-filter-btn" type="button" aria-pressed="false" data-gallery-filter="aulas">Aulas &amp; Espaço</button>
+          </div>
+          <p class="gallery-hint">8 fotos reais verificadas · clique para ampliar</p>
+        </div>
+
+        <div class="photo-gallery" id="photo-gallery" data-reveal>
+          <figure class="gallery-item" data-gallery-cat="musculacao">
+            <button
+              class="gallery-item__btn"
+              type="button"
+              data-full-src="assets/images/hero-treino.webp"
+              data-full-alt="Professora da Gaivota Academia orientando aluna no treino com barra"
+              data-full-caption="Musculação — Acompanhamento próximo da equipe de treinadores."
+              aria-label="Ampliar foto: Acompanhamento próximo na musculação"
+            >
+              <div class="gallery-item__media">
+                <img src="assets/images/hero-treino.webp" alt="Professora orientando aluna no treino com barra" width="1440" height="493" decoding="async">
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </span>
+              </div>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__cat">Musculação</span>
+                <span class="gallery-item__title">Acompanhamento de perto</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-gallery-cat="aquatico">
+            <button
+              class="gallery-item__btn"
+              type="button"
+              data-full-src="assets/images/modalidade-natacao.webp"
+              data-full-alt="Professora conduzindo aula de natação infantil na piscina aquecida"
+              data-full-caption="Natação Infantil — Aulas a partir dos 2 anos em piscina aquecida e ambiente seguro."
+              aria-label="Ampliar foto: Natação infantil a partir dos 2 anos"
+            >
+              <div class="gallery-item__media">
+                <img src="assets/images/modalidade-natacao.webp" alt="Professora conduzindo aula de natação infantil" width="345" height="315" decoding="async">
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </span>
+              </div>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__cat">Aquático</span>
+                <span class="gallery-item__title">Natação infantil (2+ anos)</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-gallery-cat="aulas">
+            <button
+              class="gallery-item__btn"
+              type="button"
+              data-full-src="assets/images/modalidade-ginastica.webp"
+              data-full-alt="Turma animada em aula de Zumba Fitness na Gaivota Academia"
+              data-full-caption="Zumba Fitness & Ginástica — Mais de 500 aulas mensais com energia contagiante."
+              aria-label="Ampliar foto: Aula coletiva de Zumba Fitness"
+            >
+              <div class="gallery-item__media">
+                <img src="assets/images/modalidade-ginastica.webp" alt="Turma animada em aula de Zumba Fitness" width="345" height="220" decoding="async">
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </span>
+              </div>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__cat">Aulas Coletivas</span>
+                <span class="gallery-item__title">Zumba Fitness e Ritmos</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-gallery-cat="musculacao">
+            <button
+              class="gallery-item__btn"
+              type="button"
+              data-full-src="assets/images/modalidade-musculacao.webp"
+              data-full-alt="Treinadora da Gaivota auxiliando aluna no exercício de supino"
+              data-full-caption="Musculação — Segurança na execução e orientação contínua na sala."
+              aria-label="Ampliar foto: Execução orientada na musculação"
+            >
+              <div class="gallery-item__media">
+                <img src="assets/images/modalidade-musculacao.webp" alt="Treinadora auxiliando aluna no supino" width="345" height="401" decoding="async">
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </span>
+              </div>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__cat">Musculação</span>
+                <span class="gallery-item__title">Treino seguro e guiado</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-gallery-cat="aulas">
+            <button
+              class="gallery-item__btn"
+              type="button"
+              data-full-src="assets/images/modalidade-boxe.webp"
+              data-full-alt="Professor orientando aluna em treino de boxe e movimentos funcionais"
+              data-full-caption="Boxe & Funcional — Aulas dinâmicas para condicionamento e alívio do estresse."
+              aria-label="Ampliar foto: Aula de boxe e treinamento funcional"
+            >
+              <div class="gallery-item__media">
+                <img src="assets/images/modalidade-boxe.webp" alt="Professor orientando aluna em aula de boxe" width="345" height="347" decoding="async">
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </span>
+              </div>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__cat">Aulas Coletivas</span>
+                <span class="gallery-item__title">Boxe e funcional</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-gallery-cat="aquatico">
+            <button
+              class="gallery-item__btn"
+              type="button"
+              data-full-src="assets/images/piscina-natacao.webp"
+              data-full-alt="Nadadores em raia na piscina aquecida da Gaivota Academia"
+              data-full-caption="Complexo Aquático — Duas piscinas que somam mais de 250 m² e 300.000 litros aquecidos."
+              aria-label="Ampliar foto: Piscinas aquecidas da Gaivota Academia"
+            >
+              <div class="gallery-item__media">
+                <img src="assets/images/piscina-natacao.webp" alt="Nadadores em raia na piscina aquecida" width="1400" height="405" decoding="async">
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </span>
+              </div>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__cat">Aquático</span>
+                <span class="gallery-item__title">2 piscinas aquecidas</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-gallery-cat="musculacao">
+            <button
+              class="gallery-item__btn"
+              type="button"
+              data-full-src="assets/images/estrutura-cardio.webp"
+              data-full-alt="Aluna treinando na sala cárdio da Gaivota Academia"
+              data-full-caption="Sala Cárdio — Equipamentos dedicados ao condicionamento aeróbico."
+              aria-label="Ampliar foto: Sala cárdio e condicionamento"
+            >
+              <div class="gallery-item__media">
+                <img src="assets/images/estrutura-cardio.webp" alt="Aluna treinando na sala cárdio" width="1000" height="361" decoding="async">
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </span>
+              </div>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__cat">Estrutura</span>
+                <span class="gallery-item__title">Sala cárdio completa</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-gallery-cat="aulas">
+            <button
+              class="gallery-item__btn"
+              type="button"
+              data-full-src="assets/images/estrutura-convivencia.webp"
+              data-full-alt="Área interna de convivência da Gaivota Academia com vista para a piscina"
+              data-full-caption="Ambiente Familiar — Espaço amplo e acolhedor para alunos e familiares."
+              aria-label="Ampliar foto: Área de convivência familiar"
+            >
+              <div class="gallery-item__media">
+                <img src="assets/images/estrutura-convivencia.webp" alt="Área interna de convivência da academia" width="345" height="323" decoding="async">
+                <span class="gallery-item__zoom" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </span>
+              </div>
+              <figcaption class="gallery-item__caption">
+                <span class="gallery-item__cat">Espaço</span>
+                <span class="gallery-item__title">Convivência familiar</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. PLANOS COMPARÁVEIS + SELETOR DE OBJETIVO
+         ==================================================================== -->
+    <section class="section" id="planos" aria-labelledby="planos-heading">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <p class="section-kicker">Planos Comparáveis</p>
+          <h2 class="section-title" id="planos-heading">
+            Compare os planos da Gaivota Academia
+          </h2>
+          <p class="section-lead">
+            Três formatos claros conforme o que você busca praticar. Consulte valores e condições atualizadas diretamente pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="goal-matcher" role="group" aria-label="Destacar plano por objetivo" data-reveal>
+          <span class="goal-matcher__label">Qual é o seu objetivo hoje?</span>
           <div class="goal-matcher__buttons">
             <button class="goal-btn" type="button" aria-pressed="true" data-goal-plan="clube">
               Academia completa + Piscina
             </button>
             <button class="goal-btn" type="button" aria-pressed="false" data-goal-plan="solo">
-              Musculação + Aulas de Ginástica
+              Musculação + Ginástica
             </button>
             <button class="goal-btn" type="button" aria-pressed="false" data-goal-plan="kids">
               Natação Infantil (2+ anos)
@@ -488,7 +654,7 @@
           </div>
         </div>
 
-        <div class="plans-grid">
+        <div class="plans-grid" data-reveal>
           <!-- Clube+ Solo -->
           <article class="plan-card" data-plan-id="solo" aria-labelledby="plano-solo-title">
             <div class="plan-card__top">
@@ -497,11 +663,11 @@
             </div>
             <h3 class="plan-card__name" id="plano-solo-title">Clube+ Solo</h3>
             <p class="plan-card__summary">
-              Para quem quer aproveitar toda a sala de musculação e a grade completa de aulas de ginástica e Spinning.
+              Ideal para quem deseja acesso total à sala de musculação e a todas as aulas de ginástica e Spinning.
             </p>
             <div class="plan-card__condition">
               <strong>Condições sob consulta</strong>
-              <span>Consulte valores vigentes direto no WhatsApp</span>
+              <span>Valores vigentes direto com a recepção</span>
             </div>
 
             <ul class="plan-compare-list">
@@ -511,7 +677,7 @@
               </li>
               <li>
                 <span class="plan-check plan-check--yes" aria-hidden="true">&#10003;</span>
-                <span>Todas as aulas de <strong>ginástica e Spinning</strong></span>
+                <span>Todas as atividades de <strong>ginástica e Spinning</strong></span>
               </li>
               <li class="is-excluded">
                 <span class="plan-check plan-check--no" aria-hidden="true">&mdash;</span>
@@ -525,7 +691,7 @@
 
             <div class="plan-card__cta">
               <a
-                class="btn btn--outline-dark btn--full"
+                class="btn btn--outline btn--full"
                 href="https://wa.me/5511959569046?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20as%20condi%C3%A7%C3%B5es%20do%20plano%20Clube%2B%20Solo%20da%20Gaivota%20Academia."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -535,7 +701,7 @@
             </div>
           </article>
 
-          <!-- Clube+ (Destaque Flagship em Azul Marinho) -->
+          <!-- Clube+ (Destaque Completo) -->
           <article class="plan-card plan-card--featured is-recommended" data-plan-id="clube" aria-labelledby="plano-clube-title">
             <div class="plan-card__top">
               <span class="plan-card__pill">Mais completo</span>
@@ -543,11 +709,11 @@
             </div>
             <h3 class="plan-card__name" id="plano-clube-title">Clube+</h3>
             <p class="plan-card__summary">
-              A experiência completa da Gaivota: musculação e ginástica ilimitadas somadas à piscina aquecida todos os dias.
+              Acesso integrado às atividades terrestres e aquáticas: musculação, ginástica e piscina aquecida todos os dias.
             </p>
             <div class="plan-card__condition">
               <strong>Condições sob consulta</strong>
-              <span>Consulte valores vigentes direto no WhatsApp</span>
+              <span>Valores vigentes direto com a recepção</span>
             </div>
 
             <ul class="plan-compare-list">
@@ -557,7 +723,7 @@
               </li>
               <li>
                 <span class="plan-check plan-check--yes" aria-hidden="true">&#10003;</span>
-                <span>Todas as aulas de <strong>ginástica e Spinning</strong></span>
+                <span>Todas as atividades de <strong>ginástica e Spinning</strong></span>
               </li>
               <li>
                 <span class="plan-check plan-check--yes" aria-hidden="true">&#10003;</span>
@@ -565,7 +731,7 @@
               </li>
               <li>
                 <span class="plan-check plan-check--yes" aria-hidden="true">&#10003;</span>
-                <span>Acesso integrado às áreas terrestre e aquática</span>
+                <span>Experiência completa terrestre + aquática</span>
               </li>
             </ul>
 
@@ -589,11 +755,11 @@
             </div>
             <h3 class="plan-card__name" id="plano-kids-title">Kids</h3>
             <p class="plan-card__summary">
-              Natação infantil em piscinas aquecidas, com turmas por nível de aprendizagem e atenção especial desde os 2 anos.
+              Dedicado à natação infantil em piscinas aquecidas, com turmas organizadas por nível de aprendizagem.
             </p>
             <div class="plan-card__condition">
               <strong>Condições sob consulta</strong>
-              <span>Consulte valores vigentes direto no WhatsApp</span>
+              <span>Valores vigentes direto com a recepção</span>
             </div>
 
             <ul class="plan-compare-list">
@@ -603,11 +769,11 @@
               </li>
               <li>
                 <span class="plan-check plan-check--yes" aria-hidden="true">&#10003;</span>
-                <span>Opção de <strong>1 ou 2 vezes por semana</strong></span>
+                <span>Frequência de <strong>1 ou 2 vezes por semana</strong></span>
               </li>
               <li>
                 <span class="plan-check plan-check--yes" aria-hidden="true">&#10003;</span>
-                <span>Turmas divididas por nível motor e técnico</span>
+                <span>Turmas por nível com foco em coordenação e segurança</span>
               </li>
               <li class="is-excluded">
                 <span class="plan-check plan-check--no" aria-hidden="true">&mdash;</span>
@@ -617,7 +783,7 @@
 
             <div class="plan-card__cta">
               <a
-                class="btn btn--outline-dark btn--full"
+                class="btn btn--outline btn--full"
                 href="https://wa.me/5511959569046?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20as%20condi%C3%A7%C3%B5es%20do%20plano%20Kids%20(nata%C3%A7%C3%A3o%20infantil)%20da%20Gaivota%20Academia."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -628,9 +794,9 @@
           </article>
         </div>
 
-        <div class="plans-note">
+        <div class="plans-note" data-reveal>
           <p>
-            <strong>Transparência comercial:</strong> esta demonstração não efetua matrículas nem pagamentos online. Para valores atualizados, disponibilidade de vagas e planos, utilize os canais verificados da academia:
+            <strong>Atendimento direto sem matrícula online nesta prévia:</strong> para consultar valores vigentes e disponibilidade de vagas, utilize os canais oficiais da Gaivota Academia:
           </p>
           <div class="plans-note__links">
             <a href="tel:+551137268565">(11) 3726-8565</a>
@@ -642,21 +808,21 @@
     </section>
 
     <!-- ====================================================================
-         4. GRADE DE HORÁRIOS ATLÉTICA (FILTRO POR MODALIDADE, DIA E PERÍODO)
+         5. HORÁRIOS INTERATIVOS
          ==================================================================== -->
-    <section class="section" id="horarios" aria-labelledby="horarios-heading">
+    <section class="section section--subtle" id="horarios" aria-labelledby="horarios-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <p class="section-kicker">Quadro de Aulas</p>
           <h2 class="section-title" id="horarios-heading">
             Horários de Ginástica e Hidroginástica
           </h2>
           <p class="section-lead">
-            Encontre rapidamente sua aula por categoria, dia da semana, período ou modalidade — leitura limpa no celular e no computador, sem tabelas espremidas.
+            Filtre por modalidade, dia da semana, período ou tipo de aula para encontrar o horário ideal — com leitura confortável no celular e no computador.
           </p>
         </div>
 
-        <div class="schedule-panel">
+        <div class="schedule-panel" data-reveal>
           <div class="schedule-panel__top">
             <div class="segmented" role="tablist" aria-label="Escolher categoria de aulas">
               <button
@@ -718,11 +884,11 @@
 
         <div class="schedule-grid" id="schedule-grid" aria-live="polite">
           <noscript>
-            <p>Ative o JavaScript para filtrar a grade de aulas, ou consulte os horários diretamente pelo WhatsApp (11) 95956-9046.</p>
+            <p>Ative o JavaScript para filtrar a grade de aulas, ou consulte os horários pelo WhatsApp (11) 95956-9046.</p>
           </noscript>
         </div>
 
-        <div class="schedule-disclaimer">
+        <div class="schedule-disclaimer" data-reveal>
           <p>
             <strong>Aviso importante:</strong> os horários acima correspondem à grade de ginástica e hidroginástica publicada no site atual e estão <strong>sujeitos a alteração sem aviso prévio</strong>. Para turmas de <strong>natação infantil e adulta</strong> e horário atualizado de funcionamento da unidade, confirme diretamente com a academia.
           </p>
@@ -739,92 +905,64 @@
     </section>
 
     <!-- ====================================================================
-         5. ESTRUTURA & HISTÓRIA — TOUR REAL EM 1.300 M²
+         6. ESTRUTURA, HISTÓRIA E SERVIÇOS ESPECIALIZADOS
          ==================================================================== -->
-    <section class="section section--sand" id="apresentacao" aria-labelledby="apresentacao-heading">
+    <section class="section section--warm" id="estrutura" aria-labelledby="estrutura-heading">
       <div class="container">
-        <div class="section-header">
-          <p class="section-kicker">Estrutura e Tradição</p>
-          <h2 class="section-title" id="apresentacao-heading">
-            Mais de 34 anos formando uma família no Jardim Bonfiglioli
+        <div class="section-header" data-reveal>
+          <p class="section-kicker">Tradição &amp; Estrutura</p>
+          <h2 class="section-title" id="estrutura-heading">
+            Mais de 34 anos cuidando de gerações no Jardim Bonfiglioli
           </h2>
         </div>
 
-        <div class="structure-grid">
-          <div class="photo-mosaic" aria-label="Tour fotográfico real dos ambientes da Gaivota Academia">
-            <figure class="mosaic-tile mosaic-tile--wide">
-              <img
-                src="assets/images/estrutura-salao.webp"
-                alt="Salão principal de musculação e aparelhos da Gaivota Academia"
-                width="1400"
-                height="433"
-                decoding="async"
-              >
-              <figcaption>Ampla sala de musculação e equipamentos</figcaption>
+        <div class="story-grid" data-reveal>
+          <div>
+            <figure class="story-feature-photo">
+              <div class="story-feature-photo__frame">
+                <img
+                  src="assets/images/estrutura-salao.webp"
+                  alt="Salão amplo de musculação e equipamentos da Gaivota Academia"
+                  width="1400"
+                  height="433"
+                  decoding="async"
+                >
+              </div>
+              <figcaption>Unidade no Jardim Bonfiglioli: mais de 1.300 m² com áreas aquática e terrestre integradas.</figcaption>
             </figure>
-            <figure class="mosaic-tile mosaic-tile--std">
-              <img
-                src="assets/images/estrutura-cardio.webp"
-                alt="Área de equipamentos cardiovasculares da Gaivota Academia"
-                width="1000"
-                height="361"
-                decoding="async"
-              >
-              <figcaption>Sala cárdio e condicionamento</figcaption>
-            </figure>
-            <figure class="mosaic-tile mosaic-tile--std">
-              <img
-                src="assets/images/ginastica-grupo.webp"
-                alt="Sala ampla de ginástica com 120 metros quadrados"
-                width="1400"
-                height="433"
-                decoding="async"
-              >
-              <figcaption>Sala de ginástica · 120 m²</figcaption>
-            </figure>
-            <figure class="mosaic-tile mosaic-tile--wide">
-              <img
-                src="assets/images/estrutura-convivencia.webp"
-                alt="Área de convivência e recepção com vista para o acesso às piscinas da Gaivota Academia"
-                width="345"
-                height="323"
-                decoding="async"
-              >
-              <figcaption>Espaço acolhedor e convivência familiar</figcaption>
-            </figure>
+
+            <div class="space-specs">
+              <div class="space-spec">
+                <span class="space-spec__num">1.300 m²+</span>
+                <span class="space-spec__label">de estrutura completa</span>
+              </div>
+              <div class="space-spec">
+                <span class="space-spec__num">250 m²+</span>
+                <span class="space-spec__label">em 2 piscinas aquecidas</span>
+              </div>
+              <div class="space-spec">
+                <span class="space-spec__num">120 m²</span>
+                <span class="space-spec__label">na sala principal de ginástica</span>
+              </div>
+              <div class="space-spec">
+                <span class="space-spec__num">Spinning + Funcional</span>
+                <span class="space-spec__label">studios dedicados na unidade</span>
+              </div>
+            </div>
           </div>
 
           <div class="story-copy">
             <p>
-              Uma das academias pioneiras e mais completas de São Paulo, a Gaivota Academia orgulha-se de ter ensinado milhares de crianças e adultos a nadar ao longo de mais de 34 anos de atuação no Jardim Bonfiglioli, na Zona Oeste de São Paulo.
+              Uma das pioneiras e mais completas academias de São Paulo, a Gaivota Academia ensinou milhares de crianças e adultos a nadar ao longo de mais de 34 anos no Jardim Bonfiglioli, mantendo o compromisso de atender cada aluno com carinho, dedicação e ambiente familiar.
             </p>
             <p>
-              Com fácil acesso pela Rodovia Raposo Tavares, o espaço combina ambientes amplos e atendimento caloroso: duas piscinas tratadas e aquecidas diariamente, sala ampla de musculação, sala cárdio, sala de ginástica de 120 m², Studio exclusivo de Spinning e Studio de Treinamento Funcional.
+              Com fácil acesso pela Rodovia Raposo Tavares, o espaço oferece duas piscinas com mais de 300.000 litros de água tratada e aquecida diariamente, ampla sala de musculação, sala cárdio, sala de ginástica de 120 m², Studio exclusivo de Spinning e Studio de Treinamento Funcional.
             </p>
 
-            <div class="space-specs">
-              <div class="space-spec">
-                <span class="space-spec__metric">1.300 m²+</span>
-                <span class="space-spec__label">de estrutura integrada</span>
-              </div>
-              <div class="space-spec">
-                <span class="space-spec__metric">250 m²+</span>
-                <span class="space-spec__label">somados nas 2 piscinas</span>
-              </div>
-              <div class="space-spec">
-                <span class="space-spec__metric">120 m²</span>
-                <span class="space-spec__label">na sala principal de ginástica</span>
-              </div>
-              <div class="space-spec">
-                <span class="space-spec__metric">Spinning + Funcional</span>
-                <span class="space-spec__label">studios dedicados na unidade</span>
-              </div>
-            </div>
-
-            <div class="values-box">
-              <h3 class="values-box__title">Missão, Visão e Valores</h3>
+            <div class="values-card">
+              <h3 class="values-card__title">Missão, Visão e Valores</h3>
               <p>
-                <strong>Missão:</strong> proporcionar que o cliente alcance e mantenha seus objetivos com qualidade de vida de maneira única, prazerosa e divertida em um ambiente familiar e amistoso.
+                <strong>Missão:</strong> proporcionar que cada cliente alcance e mantenha seus objetivos com qualidade de vida de maneira única, prazerosa e divertida em um ambiente familiar e amistoso.
               </p>
               <p>
                 <strong>Visão:</strong> ser uma empresa inovadora no ramo do fitness e wellness, sempre pensando no bem-estar de clientes e colaboradores.
@@ -842,27 +980,25 @@
       </div>
     </section>
 
-    <!-- ====================================================================
-         6. SERVIÇOS COMPLEMENTARES
-         ==================================================================== -->
+    <!-- Serviços Especializados -->
     <section class="section" id="servicos" aria-labelledby="servicos-heading">
       <div class="container">
-        <div class="section-header">
-          <p class="section-kicker">Saúde e Performance</p>
+        <div class="section-header" data-reveal>
+          <p class="section-kicker">Acompanhamento Especializado</p>
           <h2 class="section-title" id="servicos-heading">
-            Serviços especializados dentro da academia
+            Serviços que completam sua rotina de saúde
           </h2>
           <p class="section-lead">
-            Acompanhamento técnico para medir evolução, acelerar resultados com exclusividade e apoiar processos de reabilitação.
+            Apoio técnico para avaliar seu ponto de partida, personalizar cada treino e atender necessidades de reabilitação dentro da própria academia.
           </p>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card service-card--aqua">
-            <span class="service-card__kicker">Ponto de partida</span>
+        <div class="services-grid" data-reveal>
+          <article class="service-card">
+            <span class="service-card__tag">Diagnóstico</span>
             <h3 class="service-card__title">Avaliação Física</h3>
             <p class="service-card__desc">
-              Fundamental para alinhar metas entre professor e aluno com segurança e prescrição assertiva.
+              Fundamental para alinhar metas reais entre professor e aluno com segurança e prescrição assertiva.
             </p>
             <ul class="service-card__list">
               <li>Condicionamento físico (VO2 máx, frequência cardíaca e pressão arterial)</li>
@@ -882,11 +1018,11 @@
             </div>
           </article>
 
-          <article class="service-card service-card--orange">
-            <span class="service-card__kicker">Exclusividade</span>
+          <article class="service-card">
+            <span class="service-card__tag">Exclusividade</span>
             <h3 class="service-card__title">Personal Training</h3>
             <p class="service-card__desc">
-              Idealizado para quem busca exclusividade e agilidade no alcance de metas, com treino individualizado e acompanhamento integral em cada sessão.
+              Idealizado para quem busca exclusividade e agilidade no alcance de metas, com treino individualizado e acompanhamento integral em todas as sessões.
             </p>
             <div class="service-card__photo">
               <img
@@ -900,7 +1036,7 @@
           </article>
 
           <article class="service-card">
-            <span class="service-card__kicker">14 anos na Gaivota</span>
+            <span class="service-card__tag">14 anos na Gaivota</span>
             <h3 class="service-card__title">Fisioterapia</h3>
             <p class="service-card__desc">
               Atendimento conduzido pelo fisioterapeuta <strong>Rodrigo Madrigali</strong> (CREFITO 54910F). Marque uma consulta sem compromisso.
@@ -929,24 +1065,24 @@
     <!-- ====================================================================
          7. CONTATO & LOCALIZAÇÃO
          ==================================================================== -->
-    <section class="section section--navy" id="contato" aria-labelledby="contato-heading">
+    <section class="section section--dark" id="contato" aria-labelledby="contato-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <p class="section-kicker">Atendimento Direto</p>
           <h2 class="section-title" id="contato-heading">
             Fale agora com a Gaivota Academia
           </h2>
           <p class="section-lead">
-            Sem formulários travados nem páginas com erro: fale diretamente pelo WhatsApp, ligue com um toque ou envie um e-mail para o setor desejado.
+            Contato simples no celular e no computador: WhatsApp direto sem scripts de anúncios, telefones clicáveis e e-mails oficiais da unidade.
           </p>
         </div>
 
-        <div class="contact-grid">
+        <div class="contact-grid" data-reveal>
           <div class="contact-cta-box">
             <div>
               <h3>Tire dúvidas e consulte condições pelo WhatsApp</h3>
               <p>
-                Clique no botão abaixo para abrir a conversa direta com a academia — sem depender de scripts de anúncios, funcionando imediatamente no celular e no computador.
+                Clique abaixo para iniciar conversa direta com a equipe da academia e saber mais sobre planos, turmas de natação infantil/adulta e visitas presenciais.
               </p>
             </div>
 
@@ -963,7 +1099,7 @@
                 </svg>
                 WhatsApp: (11) 95956-9046
               </a>
-              <a class="btn btn--outline-light" href="tel:+551137268565">
+              <a class="btn btn--glass" href="tel:+551137268565">
                 Ligar: (11) 3726-8565
               </a>
             </div>
@@ -976,7 +1112,7 @@
                 <a href="tel:+551137268565">(11) 3726-8565</a>
                 <a href="tel:+551137267100">(11) 3726-7100</a>
               </div>
-              <p class="channel-card__meta">Números clicáveis para discagem rápida no celular.</p>
+              <p class="channel-card__meta">Números clicáveis para discagem rápida pelo celular.</p>
             </div>
 
             <div class="channel-card">
@@ -986,7 +1122,7 @@
                 <a href="mailto:planos@gaivotaacademia.com.br">planos@gaivotaacademia.com.br</a>
                 <a href="mailto:curriculo@gaivotaacademia.com.br">curriculo@gaivotaacademia.com.br</a>
               </div>
-              <p class="channel-card__meta">Atendimento geral, planos e trabalhe conosco.</p>
+              <p class="channel-card__meta">Atendimento geral, informações sobre planos e currículos.</p>
             </div>
 
             <div class="channel-card">
@@ -1013,12 +1149,33 @@
     </section>
   </main>
 
+  <!-- Lightbox Modal da Galeria -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualização ampliada de foto da academia">
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox__dialog">
+      <div class="lightbox__head">
+        <span class="lightbox__counter" id="lightbox-counter">Foto 1 de 8</span>
+        <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Fechar foto ampliada">&times;</button>
+      </div>
+      <div class="lightbox__stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox__foot">
+        <p class="lightbox__caption" id="lightbox-caption"></p>
+        <div class="lightbox__nav">
+          <button class="btn btn--glass btn--sm" id="lightbox-prev" type="button" aria-label="Foto anterior">&larr; Anterior</button>
+          <button class="btn btn--glass btn--sm" id="lightbox-next" type="button" aria-label="Próxima foto">Próxima &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Rodapé -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
         <a class="brand" href="#inicio">
-          <span class="brand__logo-wrap">
+          <span class="brand__logo-box">
             <img
               class="brand__logo"
               src="assets/images/gaivota-logo.png"
@@ -1036,10 +1193,10 @@
 
         <nav class="footer-nav" aria-label="Links do rodapé">
           <a href="#modalidades">Modalidades</a>
+          <a href="#galeria">Galeria</a>
           <a href="#planos">Planos</a>
           <a href="#horarios">Horários</a>
-          <a href="#apresentacao">Estrutura</a>
-          <a href="#servicos">Serviços</a>
+          <a href="#estrutura">Estrutura</a>
           <a href="#contato">Contato</a>
         </nav>
       </div>
