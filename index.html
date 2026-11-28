@@ -17,7 +17,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="assets/css/styles.css?v=5">
+  <link rel="stylesheet" href="assets/css/styles.css?v=6">
 </head>
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
@@ -27,7 +27,8 @@
     <div class="container demo-bar__inner">
       <p class="demo-bar__notice">
         <span class="demo-bar__tag">Prévia independente</span>
-        <span>Demonstração conceitual de redesenho — não é o site oficial da Gaivota Academia.</span>
+        <span>Não é o site oficial da Gaivota Academia</span>
+        <span class="demo-bar__sep" aria-hidden="true">·</span>
         <a href="https://www.gaivotaacademia.com.br/" target="_blank" rel="noopener noreferrer">Acessar site oficial</a>
       </p>
       <div class="demo-bar__phones" aria-label="Telefones da academia">
@@ -265,7 +266,7 @@
             <span class="stat-card__value">+34 anos</span>
             <span class="stat-card__label">de tradição no Jardim Bonfiglioli</span>
           </div>
-          <div class="stat-card stat-card--orange">
+          <div class="stat-card">
             <span class="stat-card__value">+1.300 m²</span>
             <span class="stat-card__label">de estrutura aquática e terrestre</span>
           </div>
@@ -273,7 +274,7 @@
             <span class="stat-card__value">+300 mil L</span>
             <span class="stat-card__label">em 2 piscinas tratadas e aquecidas (+250 m²)</span>
           </div>
-          <div class="stat-card stat-card--orange">
+          <div class="stat-card">
             <span class="stat-card__value">+500 aulas</span>
             <span class="stat-card__label">mensais de ginástica (+100 de Spinning)</span>
           </div>
@@ -1231,49 +1232,108 @@
     </div>
   </div>
 
-  <!-- Rodapé -->
+  <!-- Rodapé Editorial -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-top">
-        <a class="footer-brand" href="#inicio">
-          <img
-            class="footer-brand__logo"
-            src="assets/images/gaivota-logo.png"
-            alt="Logotipo Gaivota Academia"
-            width="125"
-            height="85"
-            decoding="async"
-          >
-          <span class="brand__text">
-            <span class="brand__name" style="color: #ffffff;">Gaivota Academia</span>
-            <span class="brand__sub" style="color: #d4e4f3;">Jardim Bonfiglioli · São Paulo - SP</span>
-          </span>
-        </a>
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="footer-brand" href="#inicio">
+            <img
+              class="footer-brand__logo"
+              src="assets/images/gaivota-logo.png"
+              alt="Logotipo Gaivota Academia"
+              width="125"
+              height="85"
+              decoding="async"
+            >
+            <span class="brand__text">
+              <span class="brand__name" style="color: #ffffff;">Gaivota Academia</span>
+              <span class="brand__sub" style="color: #d4e4f3;">Jardim Bonfiglioli · São Paulo - SP</span>
+            </span>
+          </a>
+          <p class="footer-brand-col__desc">
+            Há mais de 34 anos na Zona Oeste de São Paulo, com fácil acesso pela Rodovia Raposo Tavares: piscinas aquecidas, musculação acompanhada e ginástica em um ambiente familiar.
+          </p>
+          <div class="footer-social">
+            <a
+              class="footer-social__link"
+              href="https://wa.me/5511959569046?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20Gaivota%20Academia."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp Direto
+            </a>
+            <a
+              class="footer-social__link"
+              href="https://www.facebook.com/AcademiaGaivota"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Facebook Oficial
+            </a>
+          </div>
+        </div>
 
-        <nav class="footer-nav" aria-label="Links do rodapé">
-          <a href="#apresentacao">Apresentação</a>
-          <a href="#modalidades">Modalidades</a>
-          <a href="#galeria">Galeria</a>
-          <a href="#planos">Planos</a>
-          <a href="#horarios">Horários</a>
-          <a href="#servicos">Serviços</a>
-          <a href="#contato">Contato</a>
-        </nav>
+        <div>
+          <h2 class="footer-col__title">Navegação</h2>
+          <ul class="footer-list">
+            <li><a href="#apresentacao">Apresentação</a></li>
+            <li><a href="#modalidades">Modalidades</a></li>
+            <li><a href="#galeria">Galeria de Fotos</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#horarios">Horários</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__title">Destaques</h2>
+          <ul class="footer-list">
+            <li><a href="#modalidades">Natação Infantil e Adulta</a></li>
+            <li><a href="#horarios" data-jump-schedule="hidroginastica">Hidroginástica</a></li>
+            <li><a href="#modalidades">Musculação Orientada</a></li>
+            <li><a href="#horarios" data-jump-schedule="ginastica">Ginástica e Spinning</a></li>
+            <li><a href="#planos">Plano Clube+</a></li>
+            <li><a href="#planos">Plano Clube+ Solo</a></li>
+            <li><a href="#planos">Plano Kids (2+ anos)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__title">Atendimento Direto</h2>
+          <ul class="footer-list">
+            <li>
+              <a
+                href="https://wa.me/5511959569046?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20condi%C3%A7%C3%B5es%20da%20Gaivota%20Academia."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp: (11) 95956-9046
+              </a>
+            </li>
+            <li><a href="tel:+551137268565">Telefone: (11) 3726-8565</a></li>
+            <li><a href="tel:+551137267100">Telefone: (11) 3726-7100</a></li>
+            <li><a href="mailto:contato@gaivotaacademia.com.br">contato@gaivotaacademia.com.br</a></li>
+            <li><a href="mailto:planos@gaivotaacademia.com.br">planos@gaivotaacademia.com.br</a></li>
+            <li><a href="mailto:curriculo@gaivotaacademia.com.br">curriculo@gaivotaacademia.com.br</a></li>
+          </ul>
+        </div>
       </div>
 
-      <div class="footer-bottom">
+      <div class="footer-notice">
         <p>
-          <strong>Aviso de demonstração independente:</strong> esta página é uma prévia conceitual de redesenho criada exclusivamente para apresentação comercial e <strong>não representa o site oficial da Gaivota Academia</strong>. Não realiza matrículas, pagamentos nem coleta real de dados.
+          <strong>Demonstração independente (não oficial):</strong> esta página é uma prévia conceitual de redesenho para apresentação comercial e <strong>não representa o site oficial da Gaivota Academia</strong>. Não realiza matrículas, pagamentos nem coleta real de dados.
         </p>
         <p>
-          Informações e imagens reais reproduzidas a partir do levantamento público do site oficial em
+          Conteúdo e fotos reais reproduzidos a partir do levantamento público em
           <a href="https://www.gaivotaacademia.com.br/" target="_blank" rel="noopener noreferrer">www.gaivotaacademia.com.br</a>.
-          Página configurada com <code>noindex, nofollow</code> para reduzir a indexação em buscadores enquanto estiver em fase de demonstração.
+          Configurada com <code>noindex, nofollow</code> para reduzir a indexação enquanto for prévia.
         </p>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=5" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>
